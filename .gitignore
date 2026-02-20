@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode user/state files
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build/test artifacts
+*.xcresult
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp

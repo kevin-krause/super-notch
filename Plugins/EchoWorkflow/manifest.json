@@ -1,0 +1,10 @@
+{
+  "id": "echo-workflow",
+  "name": "Echo Workflow",
+  "version": "0.1.0",
+  "minHostVersion": "0.1.0",
+  "entryPoint": "EchoWorkflowPlugin",
+  "permissions": [
+    "clipboard:read"
+  ]
+}
